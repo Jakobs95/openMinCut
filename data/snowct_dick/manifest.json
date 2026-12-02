@@ -1,0 +1,3702 @@
+{
+  "DF_light_iso_3_t000_crop800_ds2_phase000": {
+    "series": "DF_light_iso_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_3_seg.zarr.zip",
+    "time_index": 0,
+    "time_seconds": 0,
+    "time_hours": 0.0,
+    "original_scan_name": "DF_light_iso_3_202502031153",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 87,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 5933920,
+    "ice_fraction": 0.0927175,
+    "density_917_kg_m3": 85.0219475,
+    "candidate_csv_rows": [
+      126,
+      133
+    ],
+    "positional_row_guess": 126,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "3ca191d4da5eabcc8c612dea55940cb27295b23fd38df1652908b105d4f64fbe",
+    "files": [
+      {
+        "name": "DF_light_iso_3_t000_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "12d90b71cafcbfeeadb7bca9c38b173114f049fb5f2e6e93fa17b1ba4eeceacb"
+      },
+      {
+        "name": "DF_light_iso_3_t000_crop800_ds2_phase000.zraw",
+        "bytes": 3687077,
+        "sha256": "4d2d1eb6bc75ffeb968b9deb499fd12c63954138a03d7120780dbab2a123a785"
+      }
+    ],
+    "metaio_pair_bytes": 3687522,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:51:34+00:00"
+  },
+  "DF_light_iso_3_t006_crop800_ds2_phase000": {
+    "series": "DF_light_iso_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_3_seg.zarr.zip",
+    "time_index": 6,
+    "time_seconds": 86400,
+    "time_hours": 24.0,
+    "original_scan_name": "DF_light_iso_3_202502041153",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 87,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6142080,
+    "ice_fraction": 0.09597,
+    "density_917_kg_m3": 88.00449,
+    "candidate_csv_rows": [
+      126,
+      133
+    ],
+    "positional_row_guess": 127,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "1836e8ea7178ce733e513fc0bb9caf974e1abd34491dfdfd806d6b2d12ab258d",
+    "files": [
+      {
+        "name": "DF_light_iso_3_t006_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "6b2ba801f9a76de8e7e2bc210c3e5226ca6e01558a6d96f04814bdb829909a25"
+      },
+      {
+        "name": "DF_light_iso_3_t006_crop800_ds2_phase000.zraw",
+        "bytes": 3573614,
+        "sha256": "85278fc1b6fd220cb01ce5ae0cd2ef63248b8136be4dea16bf63033ddbdfb70c"
+      }
+    ],
+    "metaio_pair_bytes": 3574059,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:52:00+00:00"
+  },
+  "DF_light_iso_3_t012_crop800_ds2_phase000": {
+    "series": "DF_light_iso_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_3_seg.zarr.zip",
+    "time_index": 12,
+    "time_seconds": 172800,
+    "time_hours": 48.0,
+    "original_scan_name": "DF_light_iso_3_202502051153",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 87,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6273712,
+    "ice_fraction": 0.09802675,
+    "density_917_kg_m3": 89.89052975,
+    "candidate_csv_rows": [
+      126,
+      133
+    ],
+    "positional_row_guess": 128,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "067dd8d5de006bb3449cc0e59d5ad1059b31d9ba27bf8b99ee31d8db3b03054b",
+    "files": [
+      {
+        "name": "DF_light_iso_3_t012_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "73a7ad663eb26c16121b68038f7d1ad6dd04deaae4e75e3eedc0fee5423bdae7"
+      },
+      {
+        "name": "DF_light_iso_3_t012_crop800_ds2_phase000.zraw",
+        "bytes": 3500437,
+        "sha256": "4704571b2c02af31de1a574b2ada8d70f0a6c87a6f6f81583bf5a604142cae57"
+      }
+    ],
+    "metaio_pair_bytes": 3500882,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:52:27+00:00"
+  },
+  "DF_light_iso_3_t018_crop800_ds2_phase000": {
+    "series": "DF_light_iso_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_3_seg.zarr.zip",
+    "time_index": 18,
+    "time_seconds": 259200,
+    "time_hours": 72.0,
+    "original_scan_name": "DF_light_iso_3_202502061153",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 87,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6451920,
+    "ice_fraction": 0.10081125,
+    "density_917_kg_m3": 92.44391625,
+    "candidate_csv_rows": [
+      126,
+      133
+    ],
+    "positional_row_guess": 129,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "5ec78ca38d7f08c9374bbb040224f653a0841157bff9ab0c8d716b50498926a6",
+    "files": [
+      {
+        "name": "DF_light_iso_3_t018_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "25688a4f8ae80f1886122f75162a406d2429b8c037bbcbcd371415f04cc874f0"
+      },
+      {
+        "name": "DF_light_iso_3_t018_crop800_ds2_phase000.zraw",
+        "bytes": 3476438,
+        "sha256": "3902b844943bb7a44da56498f935dce4097cd5eb2ffe128caf86f074f18f56f6"
+      }
+    ],
+    "metaio_pair_bytes": 3476883,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:52:47+00:00"
+  },
+  "DF_light_iso_3_t024_crop800_ds2_phase000": {
+    "series": "DF_light_iso_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_3_seg.zarr.zip",
+    "time_index": 24,
+    "time_seconds": 345600,
+    "time_hours": 96.0,
+    "original_scan_name": "DF_light_iso_3_202502071153",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 87,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6666873,
+    "ice_fraction": 0.104169890625,
+    "density_917_kg_m3": 95.523789703125,
+    "candidate_csv_rows": [
+      126,
+      133
+    ],
+    "positional_row_guess": 130,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "15f9592ea9494ad77bd1c3ce441c9e17133d669f781c3809fd5d6b3bcc44c43d",
+    "files": [
+      {
+        "name": "DF_light_iso_3_t024_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "4fe0fc15322f468a396b3a75f173023e53506a8a15da6b94b0df42362315ea9b"
+      },
+      {
+        "name": "DF_light_iso_3_t024_crop800_ds2_phase000.zraw",
+        "bytes": 3478899,
+        "sha256": "5290a194209684f87f8e6ce0845aed78b1545f76c5240a61d7622b75796059a8"
+      }
+    ],
+    "metaio_pair_bytes": 3479344,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:53:38+00:00"
+  },
+  "DF_light_iso_3_t030_crop800_ds2_phase000": {
+    "series": "DF_light_iso_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_3_seg.zarr.zip",
+    "time_index": 30,
+    "time_seconds": 432000,
+    "time_hours": 120.0,
+    "original_scan_name": "DF_light_iso_3_202502081153",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 87,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6817781,
+    "ice_fraction": 0.106527828125,
+    "density_917_kg_m3": 97.686018390625,
+    "candidate_csv_rows": [
+      126,
+      133
+    ],
+    "positional_row_guess": 131,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "6fa38aae6151099d21d1f8590928eac2da5d0a29f73d43c4abb468562973e316",
+    "files": [
+      {
+        "name": "DF_light_iso_3_t030_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "9df1f16d3e47401cb07c71f998dad35e4afc46a4290c612fa3a9077ec9aaaec1"
+      },
+      {
+        "name": "DF_light_iso_3_t030_crop800_ds2_phase000.zraw",
+        "bytes": 3475610,
+        "sha256": "8da63df053cc8fbf2410fb07126082097b0b0c6ad921138302c98f2cd3c4e377"
+      }
+    ],
+    "metaio_pair_bytes": 3476055,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:54:09+00:00"
+  },
+  "DF_light_iso_3_t036_crop800_ds2_phase000": {
+    "series": "DF_light_iso_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_3_seg.zarr.zip",
+    "time_index": 36,
+    "time_seconds": 518400,
+    "time_hours": 144.0,
+    "original_scan_name": "DF_light_iso_3_202502091153",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 87,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 7001653,
+    "ice_fraction": 0.109400828125,
+    "density_917_kg_m3": 100.32055939062501,
+    "candidate_csv_rows": [
+      126,
+      133
+    ],
+    "positional_row_guess": 132,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "cb2702cd250974c405d20ba0e605aa5a0cb34769f72da5cb628cd7b698560f82",
+    "files": [
+      {
+        "name": "DF_light_iso_3_t036_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "dac507bfa1037bcf408f1e016d761d028aedfafb01a568683279d3f5ebf27c3c"
+      },
+      {
+        "name": "DF_light_iso_3_t036_crop800_ds2_phase000.zraw",
+        "bytes": 3485422,
+        "sha256": "f9c526903ee07152718a6126d40283f40fe1923a0a3e9e156cc311822631d08b"
+      }
+    ],
+    "metaio_pair_bytes": 3485867,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:54:27+00:00"
+  },
+  "DF_light_iso_3_t041_crop800_ds2_phase000": {
+    "series": "DF_light_iso_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_3_seg.zarr.zip",
+    "time_index": 41,
+    "time_seconds": 590400,
+    "time_hours": 164.0,
+    "original_scan_name": "DF_light_iso_3_202502100753",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 87,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 7148879,
+    "ice_fraction": 0.111701234375,
+    "density_917_kg_m3": 102.430031921875,
+    "candidate_csv_rows": [
+      126,
+      133
+    ],
+    "positional_row_guess": 133,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "729a87084405d9f799787f3a561f7f2598e2e6cb4e2c0e03f47ffffa8e7d732a",
+    "files": [
+      {
+        "name": "DF_light_iso_3_t041_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "46cc231c890720ebf8863d12e0cf1fbf11aefdca0c2887438d54f9a6d0993d98"
+      },
+      {
+        "name": "DF_light_iso_3_t041_crop800_ds2_phase000.zraw",
+        "bytes": 3496568,
+        "sha256": "fc9aa0dfb6a649b0dd9f8d447d1ded50a91a127d85bd924754f03b794611c066"
+      }
+    ],
+    "metaio_pair_bytes": 3497013,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:54:44+00:00"
+  },
+  "DF_light_iso_8_t000_crop800_ds2_phase000": {
+    "series": "DF_light_iso_8",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_8_seg.zarr.zip",
+    "time_index": 0,
+    "time_seconds": 0,
+    "time_hours": 0.0,
+    "original_scan_name": "DF_light_iso_8_202506111034",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -8.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 85,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 5747471,
+    "ice_fraction": 0.089804234375,
+    "density_917_kg_m3": 82.350482921875,
+    "candidate_csv_rows": [
+      134,
+      141
+    ],
+    "positional_row_guess": 134,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "a58594ddd937e9b0daebfdda7df2b305bc3312cae03089c01290291603c5ea1e",
+    "files": [
+      {
+        "name": "DF_light_iso_8_t000_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "5dad00b25d003f304695b67e8bc88cfc7aefbc5f4adf9dcad772d430796ddcb7"
+      },
+      {
+        "name": "DF_light_iso_8_t000_crop800_ds2_phase000.zraw",
+        "bytes": 3572058,
+        "sha256": "b1b5aac73f603afc1f8ff578b1155791253ae1c023d229d97a1b617bbc71d737"
+      }
+    ],
+    "metaio_pair_bytes": 3572503,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:55:08+00:00"
+  },
+  "DF_light_iso_8_t006_crop800_ds2_phase000": {
+    "series": "DF_light_iso_8",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_8_seg.zarr.zip",
+    "time_index": 6,
+    "time_seconds": 86400,
+    "time_hours": 24.0,
+    "original_scan_name": "DF_light_iso_8_202506121034",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -8.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 85,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 5864849,
+    "ice_fraction": 0.091638265625,
+    "density_917_kg_m3": 84.032289578125,
+    "candidate_csv_rows": [
+      134,
+      141
+    ],
+    "positional_row_guess": 135,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "880d0810b15b3ce602ae4c84cdb29805e08da6cf8af68470b38c35fdfa99689c",
+    "files": [
+      {
+        "name": "DF_light_iso_8_t006_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "f4c24fecf0c639571dad462497e7c89451ed7b5572bb8dec12252ded5d1e9257"
+      },
+      {
+        "name": "DF_light_iso_8_t006_crop800_ds2_phase000.zraw",
+        "bytes": 3471753,
+        "sha256": "6e82560b9659e97b49830fc382acd0ef49e7d5e4df7dddc49803531510c5ac54"
+      }
+    ],
+    "metaio_pair_bytes": 3472198,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:55:35+00:00"
+  },
+  "DF_light_iso_8_t012_crop800_ds2_phase000": {
+    "series": "DF_light_iso_8",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_8_seg.zarr.zip",
+    "time_index": 12,
+    "time_seconds": 172800,
+    "time_hours": 48.0,
+    "original_scan_name": "DF_light_iso_8_202506131034",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -8.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 85,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 5916655,
+    "ice_fraction": 0.092447734375,
+    "density_917_kg_m3": 84.774572421875,
+    "candidate_csv_rows": [
+      134,
+      141
+    ],
+    "positional_row_guess": 136,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "f598f290473a35382a5bd168a67fb6d6f36505c8fdca4c62a47bf075330d3efd",
+    "files": [
+      {
+        "name": "DF_light_iso_8_t012_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "b8408d6900fc11bc5efe4f8665d102bd7c05de4bd419d90415f6b58f79c593de"
+      },
+      {
+        "name": "DF_light_iso_8_t012_crop800_ds2_phase000.zraw",
+        "bytes": 3387203,
+        "sha256": "ed4e5c3344945aed730d2f21b6e148532a426ed0f88b7c6b53cf095504155146"
+      }
+    ],
+    "metaio_pair_bytes": 3387648,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:56:04+00:00"
+  },
+  "DF_light_iso_8_t018_crop800_ds2_phase000": {
+    "series": "DF_light_iso_8",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_8_seg.zarr.zip",
+    "time_index": 18,
+    "time_seconds": 259200,
+    "time_hours": 72.0,
+    "original_scan_name": "DF_light_iso_8_202506141034",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -8.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 85,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6012401,
+    "ice_fraction": 0.093943765625,
+    "density_917_kg_m3": 86.146433078125,
+    "candidate_csv_rows": [
+      134,
+      141
+    ],
+    "positional_row_guess": 137,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "066fd7f4d6803c501918aa12c20b4dcb972f5d4abc15c207fc435d5e955222f6",
+    "files": [
+      {
+        "name": "DF_light_iso_8_t018_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "58a1e4cc328eb07f6ba18d35479503320db40e5d24853af3f4c9f665906b47f6"
+      },
+      {
+        "name": "DF_light_iso_8_t018_crop800_ds2_phase000.zraw",
+        "bytes": 3344071,
+        "sha256": "58a51fc213f80f2b6f88a2ef60e92e8c7c7f90dce0fa14d3dbe4bdb290c7597d"
+      }
+    ],
+    "metaio_pair_bytes": 3344516,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:56:33+00:00"
+  },
+  "DF_light_iso_8_t024_crop800_ds2_phase000": {
+    "series": "DF_light_iso_8",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_8_seg.zarr.zip",
+    "time_index": 24,
+    "time_seconds": 345600,
+    "time_hours": 96.0,
+    "original_scan_name": "DF_light_iso_8_202506151034",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -8.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 85,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6026867,
+    "ice_fraction": 0.094169796875,
+    "density_917_kg_m3": 86.353703734375,
+    "candidate_csv_rows": [
+      134,
+      141
+    ],
+    "positional_row_guess": 138,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "93c9a4fb92ea262a4a6f1799e3263406addc78e57b5eaac1cb9cd543aced5210",
+    "files": [
+      {
+        "name": "DF_light_iso_8_t024_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "85a92d63b65d07f57811c986188e2c77c8c76712b4d0b26b58eeaff367839965"
+      },
+      {
+        "name": "DF_light_iso_8_t024_crop800_ds2_phase000.zraw",
+        "bytes": 3285837,
+        "sha256": "cb0593af3041feb92d645345b72606fe5181a991ae9ad7a873b49ed1141a0dc9"
+      }
+    ],
+    "metaio_pair_bytes": 3286282,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:56:56+00:00"
+  },
+  "DF_light_iso_8_t030_crop800_ds2_phase000": {
+    "series": "DF_light_iso_8",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_8_seg.zarr.zip",
+    "time_index": 30,
+    "time_seconds": 432000,
+    "time_hours": 120.0,
+    "original_scan_name": "DF_light_iso_8_202506161034",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -8.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 85,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6090590,
+    "ice_fraction": 0.09516546875,
+    "density_917_kg_m3": 87.26673484375,
+    "candidate_csv_rows": [
+      134,
+      141
+    ],
+    "positional_row_guess": 139,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "9d25e125150c05452a704a48260e8797d545bca2ac6cb40893d60ee719d89732",
+    "files": [
+      {
+        "name": "DF_light_iso_8_t030_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "318462d64484c87e9967165d680ecd0a5f6223366552410e72bb99b38724af24"
+      },
+      {
+        "name": "DF_light_iso_8_t030_crop800_ds2_phase000.zraw",
+        "bytes": 3253879,
+        "sha256": "5833da4d9a327d8858f0f701988d9cd47b560d0578693e967861a7cecdbebe5f"
+      }
+    ],
+    "metaio_pair_bytes": 3254324,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:57:39+00:00"
+  },
+  "DF_light_iso_8_t036_crop800_ds2_phase000": {
+    "series": "DF_light_iso_8",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_8_seg.zarr.zip",
+    "time_index": 36,
+    "time_seconds": 518400,
+    "time_hours": 144.0,
+    "original_scan_name": "DF_light_iso_8_202506171034",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -8.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 85,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6180395,
+    "ice_fraction": 0.096568671875,
+    "density_917_kg_m3": 88.553472109375,
+    "candidate_csv_rows": [
+      134,
+      141
+    ],
+    "positional_row_guess": 140,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "dd9e99bb7a0ffd0e92484cbf5e15d5f9c2bdb71ee994f78faa42a239dd879cee",
+    "files": [
+      {
+        "name": "DF_light_iso_8_t036_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "d4f7083e7342066df6758f81e256b59c60dfc199be288a1649130b0cf5dc08c6"
+      },
+      {
+        "name": "DF_light_iso_8_t036_crop800_ds2_phase000.zraw",
+        "bytes": 3240638,
+        "sha256": "afc3dee7960b9ea773fabc9b8814a7b9b6f8f4312d354fbca2c8639db977a3c1"
+      }
+    ],
+    "metaio_pair_bytes": 3241083,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:58:08+00:00"
+  },
+  "DF_light_iso_8_t041_crop800_ds2_phase000": {
+    "series": "DF_light_iso_8",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/DF_light_iso_8_seg.zarr.zip",
+    "time_index": 41,
+    "time_seconds": 590400,
+    "time_hours": 164.0,
+    "original_scan_name": "DF_light_iso_8_202506180634",
+    "temperature_gradient_K_m": 0.0,
+    "temperature_mean_C": -8.0,
+    "initial_snow_type": "DF",
+    "initial_archive_density_kg_m3": 85,
+    "initial_archive_SSA_m2_kg": 57,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 6306478,
+    "ice_fraction": 0.09853871875,
+    "density_917_kg_m3": 90.36000509375,
+    "candidate_csv_rows": [
+      134,
+      141
+    ],
+    "positional_row_guess": 141,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "4e6e605995ecb817f1b2d4926f58ba1d13bd68af1a345738f848daa1573dcd6c",
+    "files": [
+      {
+        "name": "DF_light_iso_8_t041_crop800_ds2_phase000.mhd",
+        "bytes": 445,
+        "sha256": "52ac36b6e6fb1e68b133f4e85c906b5c1b75e0f87a4cc6743f08f518faea7435"
+      },
+      {
+        "name": "DF_light_iso_8_t041_crop800_ds2_phase000.zraw",
+        "bytes": 3250789,
+        "sha256": "3118d4a2b41697b65d6c7303b5a4b2aff7e09f101d2ba4fede7d343b69f87479"
+      }
+    ],
+    "metaio_pair_bytes": 3251234,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:58:31+00:00"
+  },
+  "RG_dense_grad_100_3_t000_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_100_3_seg.zarr.zip",
+    "time_index": 0,
+    "time_seconds": 0,
+    "time_hours": 0.0,
+    "original_scan_name": "RG2_dense_grad_100_3_202501201106",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23402537,
+    "ice_fraction": 0.365664640625,
+    "density_917_kg_m3": 335.314475453125,
+    "candidate_csv_rows": [
+      148,
+      155
+    ],
+    "positional_row_guess": 148,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "00a30615acdd8a388594cac0c821eb31c18c2d500c05bcaecb528b0bb75452b4",
+    "files": [
+      {
+        "name": "RG_dense_grad_100_3_t000_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "1b08d975e5350fdfe434093ddbad83ca583c07329623c3efa9e5bb8b73ff94b8"
+      },
+      {
+        "name": "RG_dense_grad_100_3_t000_crop800_ds2_phase000.zraw",
+        "bytes": 5884482,
+        "sha256": "9cf205b38d3f17f13fde9ed084762bb2276b3a4b993d7d71e8565713009da560"
+      }
+    ],
+    "metaio_pair_bytes": 5884932,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T22:59:19+00:00"
+  },
+  "RG_dense_grad_100_3_t006_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_100_3_seg.zarr.zip",
+    "time_index": 6,
+    "time_seconds": 86400,
+    "time_hours": 24.0,
+    "original_scan_name": "RG2_dense_grad_100_3_202501211106",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23384746,
+    "ice_fraction": 0.36538665625,
+    "density_917_kg_m3": 335.05956378125,
+    "candidate_csv_rows": [
+      148,
+      155
+    ],
+    "positional_row_guess": 149,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "3093427f6a99632311b57ab7f9c79dad4ac15f17b31873de1061b9f0d8da5401",
+    "files": [
+      {
+        "name": "RG_dense_grad_100_3_t006_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "8fdbe0c5c2ee2429e5a900b0ef6aa17b246b11414f1d38fb5a4af85e91f8f4fa"
+      },
+      {
+        "name": "RG_dense_grad_100_3_t006_crop800_ds2_phase000.zraw",
+        "bytes": 6701658,
+        "sha256": "9204e1476b2163cffa4149cdd10053f6cf2fe68f2811d37b353db6d8dc5241fe"
+      }
+    ],
+    "metaio_pair_bytes": 6702108,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:00:00+00:00"
+  },
+  "RG_dense_grad_100_3_t012_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_100_3_seg.zarr.zip",
+    "time_index": 12,
+    "time_seconds": 172800,
+    "time_hours": 48.0,
+    "original_scan_name": "RG2_dense_grad_100_3_202501221106",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23338804,
+    "ice_fraction": 0.3646688125,
+    "density_917_kg_m3": 334.4013010625,
+    "candidate_csv_rows": [
+      148,
+      155
+    ],
+    "positional_row_guess": 150,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "3c26ce85a6d87d7cf80fece14a86646b90493e9625975de42652f20bcf7cc02b",
+    "files": [
+      {
+        "name": "RG_dense_grad_100_3_t012_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "330fe784a5f45299477d4208b805c5b1336122805ccff4c7dddedf0af6a33d52"
+      },
+      {
+        "name": "RG_dense_grad_100_3_t012_crop800_ds2_phase000.zraw",
+        "bytes": 6778878,
+        "sha256": "c4d32f2136a25829a627d81939a76abc32c724ca51bc358bf3e9065f73d5d949"
+      }
+    ],
+    "metaio_pair_bytes": 6779328,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:00:45+00:00"
+  },
+  "RG_dense_grad_100_3_t018_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_100_3_seg.zarr.zip",
+    "time_index": 18,
+    "time_seconds": 259200,
+    "time_hours": 72.0,
+    "original_scan_name": "RG2_dense_grad_100_3_202501231106",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23339297,
+    "ice_fraction": 0.364676515625,
+    "density_917_kg_m3": 334.408364828125,
+    "candidate_csv_rows": [
+      148,
+      155
+    ],
+    "positional_row_guess": 151,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "81dbdaaf4b8efd86d990a440692168c6e34a9e2169bd3398bc2f87abe6d1f624",
+    "files": [
+      {
+        "name": "RG_dense_grad_100_3_t018_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "5b3d116d88038ee442700ea5bec59d970705f8a964b98af94c977a7643b80403"
+      },
+      {
+        "name": "RG_dense_grad_100_3_t018_crop800_ds2_phase000.zraw",
+        "bytes": 6668511,
+        "sha256": "0010cf1d0ec40d3285e81ca3edf37beef0784e5baad9f513d3727628f04e9698"
+      }
+    ],
+    "metaio_pair_bytes": 6668961,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:01:25+00:00"
+  },
+  "RG_dense_grad_100_3_t024_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_100_3_seg.zarr.zip",
+    "time_index": 24,
+    "time_seconds": 345600,
+    "time_hours": 96.0,
+    "original_scan_name": "RG2_dense_grad_100_3_202501241106",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23439269,
+    "ice_fraction": 0.366238578125,
+    "density_917_kg_m3": 335.840776140625,
+    "candidate_csv_rows": [
+      148,
+      155
+    ],
+    "positional_row_guess": 152,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "35c9665ff31aff9873c4b3ddd7162860c70f03727368917e2b5291c6c7b10efe",
+    "files": [
+      {
+        "name": "RG_dense_grad_100_3_t024_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "51d2a53e78f7134d9e6ea7db1d4b0f7ee8bccb3d47519e27ba99e46a37c045d2"
+      },
+      {
+        "name": "RG_dense_grad_100_3_t024_crop800_ds2_phase000.zraw",
+        "bytes": 6630382,
+        "sha256": "4384924aa86d331a034cd312690e4c22e76ecdc7868798734be600bcf077b9a2"
+      }
+    ],
+    "metaio_pair_bytes": 6630832,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:02:08+00:00"
+  },
+  "RG_dense_grad_100_3_t030_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_100_3_seg.zarr.zip",
+    "time_index": 30,
+    "time_seconds": 432000,
+    "time_hours": 120.0,
+    "original_scan_name": "RG2_dense_grad_100_3_202501251106",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23452866,
+    "ice_fraction": 0.36645103125,
+    "density_917_kg_m3": 336.03559565625,
+    "candidate_csv_rows": [
+      148,
+      155
+    ],
+    "positional_row_guess": 153,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "7e50106e41ac23731dcd6bc7af63496a260044a31c3339ef21016e6139408db3",
+    "files": [
+      {
+        "name": "RG_dense_grad_100_3_t030_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "202ac338f2ab09b1d7204ca61893364059bdd90ecd41ec91498f9c6f835b49df"
+      },
+      {
+        "name": "RG_dense_grad_100_3_t030_crop800_ds2_phase000.zraw",
+        "bytes": 6608678,
+        "sha256": "2bd0181e99374c345e0ffe8e8ee59954f0813374e45e4c109b908768d5a03119"
+      }
+    ],
+    "metaio_pair_bytes": 6609128,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:02:45+00:00"
+  },
+  "RG_dense_grad_100_3_t036_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_100_3_seg.zarr.zip",
+    "time_index": 36,
+    "time_seconds": 518400,
+    "time_hours": 144.0,
+    "original_scan_name": "RG2_dense_grad_100_3_202501261106",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23466581,
+    "ice_fraction": 0.366665328125,
+    "density_917_kg_m3": 336.232105890625,
+    "candidate_csv_rows": [
+      148,
+      155
+    ],
+    "positional_row_guess": 154,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "def24cd0d57b20597c9039b0e23c139f2caf43e4bca75156b4c8f0cea650f7de",
+    "files": [
+      {
+        "name": "RG_dense_grad_100_3_t036_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "22b07e86a014d7222ecf97cf783bdb0853d3fb5ab75890287b7468306278e9b6"
+      },
+      {
+        "name": "RG_dense_grad_100_3_t036_crop800_ds2_phase000.zraw",
+        "bytes": 6640597,
+        "sha256": "b5343a3fee427daf7066f092eccd628e4cf2011f6e73b141a8543bad3358446e"
+      }
+    ],
+    "metaio_pair_bytes": 6641047,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:03:18+00:00"
+  },
+  "RG_dense_grad_100_3_t041_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_100_3_seg.zarr.zip",
+    "time_index": 41,
+    "time_seconds": 590400,
+    "time_hours": 164.0,
+    "original_scan_name": "RG2_dense_grad_100_3_202501270706",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23421651,
+    "ice_fraction": 0.365963296875,
+    "density_917_kg_m3": 335.58834323437503,
+    "candidate_csv_rows": [
+      148,
+      155
+    ],
+    "positional_row_guess": 155,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "6a2ec746495a9af6ac741f9889c496eca919e7b1d86d100380be4d4817ec5654",
+    "files": [
+      {
+        "name": "RG_dense_grad_100_3_t041_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "c85e12d6ca82b4423cdb04fd5693b25640973f9abb1f9d7c117fe82a2e5bdb95"
+      },
+      {
+        "name": "RG_dense_grad_100_3_t041_crop800_ds2_phase000.zraw",
+        "bytes": 6618513,
+        "sha256": "abbe9d36784eff9087c42a6bcdb49f1d1fac35c2ffc7a1c596eadaaba0308301"
+      }
+    ],
+    "metaio_pair_bytes": 6618963,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:03:53+00:00"
+  },
+  "RG_dense_grad_10_3_t000_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_10_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_10_3_seg.zarr.zip",
+    "time_index": 0,
+    "time_seconds": 0,
+    "time_hours": 0.0,
+    "original_scan_name": "RG2_dense_grad_10_3_202502241154",
+    "temperature_gradient_K_m": 10.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23404520,
+    "ice_fraction": 0.365695625,
+    "density_917_kg_m3": 335.342888125,
+    "candidate_csv_rows": [
+      156,
+      163
+    ],
+    "positional_row_guess": 156,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "7c29543865484a0a948f90efcbf09b490e37419da892755ce4833bed33762c42",
+    "files": [
+      {
+        "name": "RG_dense_grad_10_3_t000_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "6540a40fe4fac9f10c96e2f97fb79ce9d88f7b1f26bea6bf463ee5fe0f560624"
+      },
+      {
+        "name": "RG_dense_grad_10_3_t000_crop800_ds2_phase000.zraw",
+        "bytes": 5942328,
+        "sha256": "a151776851f8fb9827ac0f18de4f206a809bfdb7f3cc96f6203da62e04cf5334"
+      }
+    ],
+    "metaio_pair_bytes": 5942777,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:04:29+00:00"
+  },
+  "RG_dense_grad_10_3_t006_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_10_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_10_3_seg.zarr.zip",
+    "time_index": 6,
+    "time_seconds": 86400,
+    "time_hours": 24.0,
+    "original_scan_name": "RG2_dense_grad_10_3_202502251154",
+    "temperature_gradient_K_m": 10.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23464854,
+    "ice_fraction": 0.36663834375,
+    "density_917_kg_m3": 336.20736121875,
+    "candidate_csv_rows": [
+      156,
+      163
+    ],
+    "positional_row_guess": 157,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "a91696a44686fac28254e8525b4410e8318353f80e6e32411410498262b7913e",
+    "files": [
+      {
+        "name": "RG_dense_grad_10_3_t006_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "88d3f4abf589e80a86004091ca0828d5ebd2975a33ea06b19181f3db9b29e21d"
+      },
+      {
+        "name": "RG_dense_grad_10_3_t006_crop800_ds2_phase000.zraw",
+        "bytes": 5880978,
+        "sha256": "566d2363ec22a20ad388794cb9cdde9883ff4d39d7213ba5705f5495d597c5d4"
+      }
+    ],
+    "metaio_pair_bytes": 5881427,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:05:14+00:00"
+  },
+  "RG_dense_grad_10_3_t012_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_10_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_10_3_seg.zarr.zip",
+    "time_index": 12,
+    "time_seconds": 172800,
+    "time_hours": 48.0,
+    "original_scan_name": "RG2_dense_grad_10_3_202502261154",
+    "temperature_gradient_K_m": 10.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23474988,
+    "ice_fraction": 0.3667966875,
+    "density_917_kg_m3": 336.3525624375,
+    "candidate_csv_rows": [
+      156,
+      163
+    ],
+    "positional_row_guess": 158,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "7c3b617c3f37db6d9e9392b2e4bd8e3754fb525309746045089f025e80cb29f7",
+    "files": [
+      {
+        "name": "RG_dense_grad_10_3_t012_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "d63fc888d8b22e944b674d1ebec6fa06fbf8d59ba943d66503b94c3293c93373"
+      },
+      {
+        "name": "RG_dense_grad_10_3_t012_crop800_ds2_phase000.zraw",
+        "bytes": 5834046,
+        "sha256": "dab96af691be65201071c6b004f2c7ab4b312ab67a5985001d1822b3aa0cf384"
+      }
+    ],
+    "metaio_pair_bytes": 5834495,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:05:53+00:00"
+  },
+  "RG_dense_grad_10_3_t018_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_10_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_10_3_seg.zarr.zip",
+    "time_index": 18,
+    "time_seconds": 259200,
+    "time_hours": 72.0,
+    "original_scan_name": "RG2_dense_grad_10_3_202502271154",
+    "temperature_gradient_K_m": 10.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23494132,
+    "ice_fraction": 0.3670958125,
+    "density_917_kg_m3": 336.6268600625,
+    "candidate_csv_rows": [
+      156,
+      163
+    ],
+    "positional_row_guess": 159,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "46b09f593ccf79215ca44eade74e79190a518720156566dafc4f431a13d4a161",
+    "files": [
+      {
+        "name": "RG_dense_grad_10_3_t018_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "4f00f2045cdfd768cab2a34553df74df298c23bb881acd33813301d240b922a8"
+      },
+      {
+        "name": "RG_dense_grad_10_3_t018_crop800_ds2_phase000.zraw",
+        "bytes": 5794476,
+        "sha256": "8fce10b01c058751332d976ff23f1319221b093445eac4a8eb2ae2032fe85314"
+      }
+    ],
+    "metaio_pair_bytes": 5794925,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:06:31+00:00"
+  },
+  "RG_dense_grad_10_3_t024_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_10_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_10_3_seg.zarr.zip",
+    "time_index": 24,
+    "time_seconds": 345600,
+    "time_hours": 96.0,
+    "original_scan_name": "RG2_dense_grad_10_3_202502281154",
+    "temperature_gradient_K_m": 10.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23506342,
+    "ice_fraction": 0.36728659375,
+    "density_917_kg_m3": 336.80180646875,
+    "candidate_csv_rows": [
+      156,
+      163
+    ],
+    "positional_row_guess": 160,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "9b6aaac44d19259b34df288af95c38cff01b890cfe5cf6b444a547bfb1835417",
+    "files": [
+      {
+        "name": "RG_dense_grad_10_3_t024_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "1a09b6e1192839000dda491097da798e33e7d8796719ba8dfd1c43aa739f0156"
+      },
+      {
+        "name": "RG_dense_grad_10_3_t024_crop800_ds2_phase000.zraw",
+        "bytes": 5757473,
+        "sha256": "7f62d9d82d386e6fe66cbd75c81ce678e08e1f7e2725b75bf5377d72c0b68de8"
+      }
+    ],
+    "metaio_pair_bytes": 5757922,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:07:00+00:00"
+  },
+  "RG_dense_grad_10_3_t030_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_10_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_10_3_seg.zarr.zip",
+    "time_index": 30,
+    "time_seconds": 432000,
+    "time_hours": 120.0,
+    "original_scan_name": "RG2_dense_grad_10_3_202503011154",
+    "temperature_gradient_K_m": 10.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23497914,
+    "ice_fraction": 0.36715490625,
+    "density_917_kg_m3": 336.68104903125004,
+    "candidate_csv_rows": [
+      156,
+      163
+    ],
+    "positional_row_guess": 161,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "6d30b935804b6ea9f43da2eef339cf1744fccb9c756ee1f00a106d92a87728ee",
+    "files": [
+      {
+        "name": "RG_dense_grad_10_3_t030_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "bb74b07acdc3045ad83c247fa00ccd3845ac4e2bb7d0bb20f51d86192dd2b8ad"
+      },
+      {
+        "name": "RG_dense_grad_10_3_t030_crop800_ds2_phase000.zraw",
+        "bytes": 5722353,
+        "sha256": "aa1a5f4a656559dbeff4daf1065c40a6d58f62680f639a6625278ff49c2a6fbf"
+      }
+    ],
+    "metaio_pair_bytes": 5722802,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:07:37+00:00"
+  },
+  "RG_dense_grad_10_3_t036_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_10_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_10_3_seg.zarr.zip",
+    "time_index": 36,
+    "time_seconds": 518400,
+    "time_hours": 144.0,
+    "original_scan_name": "RG2_dense_grad_10_3_202503021154",
+    "temperature_gradient_K_m": 10.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23517178,
+    "ice_fraction": 0.36745590625,
+    "density_917_kg_m3": 336.95706603125,
+    "candidate_csv_rows": [
+      156,
+      163
+    ],
+    "positional_row_guess": 162,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "8851066a344794b92297d77330f7221b90639fc7a23b2ff4a28f10609b11037b",
+    "files": [
+      {
+        "name": "RG_dense_grad_10_3_t036_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "f79ce7c63fe1cd048a2f8508a6017f3704ecd8293cb45dbf202c567bb340f7bf"
+      },
+      {
+        "name": "RG_dense_grad_10_3_t036_crop800_ds2_phase000.zraw",
+        "bytes": 5686452,
+        "sha256": "d189cce2f815d271f2fff9626393f836c5932c621a732131e9dde603a26f6b09"
+      }
+    ],
+    "metaio_pair_bytes": 5686901,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:08:19+00:00"
+  },
+  "RG_dense_grad_10_3_t041_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_10_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_10_3_seg.zarr.zip",
+    "time_index": 41,
+    "time_seconds": 590400,
+    "time_hours": 164.0,
+    "original_scan_name": "RG2_dense_grad_10_3_202503030754",
+    "temperature_gradient_K_m": 10.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 336,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23517701,
+    "ice_fraction": 0.367464078125,
+    "density_917_kg_m3": 336.964559640625,
+    "candidate_csv_rows": [
+      156,
+      163
+    ],
+    "positional_row_guess": 163,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "dcff143cb23a83539744f87e90f9db142521636b8a357f22ea062192be0edbeb",
+    "files": [
+      {
+        "name": "RG_dense_grad_10_3_t041_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "263727e038f7af155ea296eb1ba1f0c88e0aa0b28ca1de7ef355e615d56da3be"
+      },
+      {
+        "name": "RG_dense_grad_10_3_t041_crop800_ds2_phase000.zraw",
+        "bytes": 5657639,
+        "sha256": "f1ca407c4d77306129b06bd3d138276138eaaa57522fa85499b286a273c64b30"
+      }
+    ],
+    "metaio_pair_bytes": 5658088,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:08:48+00:00"
+  },
+  "RG_light_grad_100_3_t000_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_3_seg.zarr.zip",
+    "time_index": 0,
+    "time_seconds": 0,
+    "time_hours": 0.0,
+    "original_scan_name": "RG_light_grad_100_3_202503241444",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 231,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 16348754,
+    "ice_fraction": 0.25544928125,
+    "density_917_kg_m3": 234.24699090625,
+    "candidate_csv_rows": [
+      204,
+      211
+    ],
+    "positional_row_guess": 204,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "4bad05316326c2fb8be9435f1a1229f3767aa0493cdd33b32e3590b764852b38",
+    "files": [
+      {
+        "name": "RG_light_grad_100_3_t000_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "87ac4a8f792dbdf64fff161711e9ab5381e51a1cf92e72ef09fcdf059643e09e"
+      },
+      {
+        "name": "RG_light_grad_100_3_t000_crop800_ds2_phase000.zraw",
+        "bytes": 5596655,
+        "sha256": "f0059444f9add75df34e969802903f9cf6b2763eb613e2c894026099c56940c6"
+      }
+    ],
+    "metaio_pair_bytes": 5597105,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:09:28+00:00"
+  },
+  "RG_light_grad_100_3_t006_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_3_seg.zarr.zip",
+    "time_index": 6,
+    "time_seconds": 86400,
+    "time_hours": 24.0,
+    "original_scan_name": "RG_light_grad_100_3_202503251444",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 231,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 16256592,
+    "ice_fraction": 0.25400925,
+    "density_917_kg_m3": 232.92648225000002,
+    "candidate_csv_rows": [
+      204,
+      211
+    ],
+    "positional_row_guess": 205,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "78c417e3671e0591514b0a93048fb6297a36be8116eb6a223ee047b782933b7a",
+    "files": [
+      {
+        "name": "RG_light_grad_100_3_t006_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "73cc1bb1acd18e16378f340bc59996dcc71f7a9d11f7530fe68f1544bae0fe04"
+      },
+      {
+        "name": "RG_light_grad_100_3_t006_crop800_ds2_phase000.zraw",
+        "bytes": 5641641,
+        "sha256": "78df7bb349a6acee629600f20d5f4cf43eb6fd957ab072e3eab5327d58d42d3c"
+      }
+    ],
+    "metaio_pair_bytes": 5642091,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:10:03+00:00"
+  },
+  "RG_light_grad_100_3_t012_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_3_seg.zarr.zip",
+    "time_index": 12,
+    "time_seconds": 172800,
+    "time_hours": 48.0,
+    "original_scan_name": "RG_light_grad_100_3_202503261444",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 231,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 16137758,
+    "ice_fraction": 0.25215246875,
+    "density_917_kg_m3": 231.22381384375004,
+    "candidate_csv_rows": [
+      204,
+      211
+    ],
+    "positional_row_guess": 206,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "2af4c904ef8fdcbc379c9d25fb0691f66f2429c7f1dd3606c8f3fa20a7443371",
+    "files": [
+      {
+        "name": "RG_light_grad_100_3_t012_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "298c6a316dcddbd715494673abc2a1aa85e4d926f12ff947bdbb36758c331960"
+      },
+      {
+        "name": "RG_light_grad_100_3_t012_crop800_ds2_phase000.zraw",
+        "bytes": 5202734,
+        "sha256": "63f32d9c6e0d2d986ac512df11763b18a3300e7658906ea97931731382866bc4"
+      }
+    ],
+    "metaio_pair_bytes": 5203184,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:10:35+00:00"
+  },
+  "RG_light_grad_100_3_t018_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_3_seg.zarr.zip",
+    "time_index": 18,
+    "time_seconds": 259200,
+    "time_hours": 72.0,
+    "original_scan_name": "RG_light_grad_100_3_202503271444",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 231,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 15997617,
+    "ice_fraction": 0.249962765625,
+    "density_917_kg_m3": 229.215856078125,
+    "candidate_csv_rows": [
+      204,
+      211
+    ],
+    "positional_row_guess": 207,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "ab177aa6d065ac11bfabf5fd931856f8ecacc7facd3a006240c54a5a5d323159",
+    "files": [
+      {
+        "name": "RG_light_grad_100_3_t018_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "83890a394ffa69117f0d1820a8fcd3194e5f86e602138d8a922fc7813b6e5a7e"
+      },
+      {
+        "name": "RG_light_grad_100_3_t018_crop800_ds2_phase000.zraw",
+        "bytes": 4842828,
+        "sha256": "9add2aa190da62a91200e3e55ea0533784d2485a874706dd8a158fc633c32f06"
+      }
+    ],
+    "metaio_pair_bytes": 4843278,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:11:03+00:00"
+  },
+  "RG_light_grad_100_3_t024_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_3_seg.zarr.zip",
+    "time_index": 24,
+    "time_seconds": 345600,
+    "time_hours": 96.0,
+    "original_scan_name": "RG_light_grad_100_3_202503281444",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 231,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 15927727,
+    "ice_fraction": 0.248870734375,
+    "density_917_kg_m3": 228.21446342187502,
+    "candidate_csv_rows": [
+      204,
+      211
+    ],
+    "positional_row_guess": 208,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "05e90c79b80310b7ca0f6401e3181968af69ff28ceae24648d9e6480ac9e0d13",
+    "files": [
+      {
+        "name": "RG_light_grad_100_3_t024_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "463c64b468c412e659fde352f31d859b250774f9fe6aa3ebbbea671737a3945f"
+      },
+      {
+        "name": "RG_light_grad_100_3_t024_crop800_ds2_phase000.zraw",
+        "bytes": 4588522,
+        "sha256": "7bfd1f923eb562ef40edad17714899540aaa0b46d0fc3b6f38f0ffa246bf18e0"
+      }
+    ],
+    "metaio_pair_bytes": 4588972,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:11:37+00:00"
+  },
+  "RG_light_grad_100_3_t030_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_3_seg.zarr.zip",
+    "time_index": 30,
+    "time_seconds": 432000,
+    "time_hours": 120.0,
+    "original_scan_name": "RG_light_grad_100_3_202503291444",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 231,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 15876234,
+    "ice_fraction": 0.24806615625,
+    "density_917_kg_m3": 227.47666528125,
+    "candidate_csv_rows": [
+      204,
+      211
+    ],
+    "positional_row_guess": 209,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "4b5ff12962308935201fe132a2d0cd51abebadab6e4181e033b33c98fe5d9e27",
+    "files": [
+      {
+        "name": "RG_light_grad_100_3_t030_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "95bdf8409df12ae4a63e34209a323c8d39de584002a3f862e9023dafdf139def"
+      },
+      {
+        "name": "RG_light_grad_100_3_t030_crop800_ds2_phase000.zraw",
+        "bytes": 4424366,
+        "sha256": "c3516d180d1ed0ae9a30e6a25569b4ee48368792724a3d20b76a09b8c46afdea"
+      }
+    ],
+    "metaio_pair_bytes": 4424816,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:12:08+00:00"
+  },
+  "RG_light_grad_100_3_t036_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_3_seg.zarr.zip",
+    "time_index": 36,
+    "time_seconds": 518400,
+    "time_hours": 144.0,
+    "original_scan_name": "RG_light_grad_100_3_202503301444",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 231,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 15879793,
+    "ice_fraction": 0.248121765625,
+    "density_917_kg_m3": 227.527659078125,
+    "candidate_csv_rows": [
+      204,
+      211
+    ],
+    "positional_row_guess": 210,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "3b410f18b4d9be14a2a2ba4d4568a31742f140d35a08a4c8df74e8dbca58b964",
+    "files": [
+      {
+        "name": "RG_light_grad_100_3_t036_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "09d89119fa7b14c6cd2d56348955db119d602a6f673b07cb1284c57284464cf8"
+      },
+      {
+        "name": "RG_light_grad_100_3_t036_crop800_ds2_phase000.zraw",
+        "bytes": 4352083,
+        "sha256": "9be51985b89c4d4e61fa1efa734d82acbcc23982ba1c52fc1501c6e70b66bde5"
+      }
+    ],
+    "metaio_pair_bytes": 4352533,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:12:31+00:00"
+  },
+  "RG_light_grad_100_3_t040_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_3_seg.zarr.zip",
+    "time_index": 40,
+    "time_seconds": 576000,
+    "time_hours": 160.0,
+    "original_scan_name": "RG_light_grad_100_3_202503310644",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 231,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 15786931,
+    "ice_fraction": 0.246670796875,
+    "density_917_kg_m3": 226.19712073437498,
+    "candidate_csv_rows": [
+      204,
+      211
+    ],
+    "positional_row_guess": 211,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "e750af7322207e25fb43e7c286eca73e1038cb9d7642e3d03b9395d4f49e60f7",
+    "files": [
+      {
+        "name": "RG_light_grad_100_3_t040_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "82d91509da2885439bb1487ad4f400d7285f5c048234dab99f4a87f2fdce495a"
+      },
+      {
+        "name": "RG_light_grad_100_3_t040_crop800_ds2_phase000.zraw",
+        "bytes": 4338606,
+        "sha256": "ca3dad042496c126a92f5f08c2325134a5b1e8b30c413d9aaceb61bed9c945fa"
+      }
+    ],
+    "metaio_pair_bytes": 4339056,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:12:54+00:00"
+  },
+  "RG_dense_grad_40_3_t000_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_40_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_40_3_seg.zarr.zip",
+    "time_index": 0,
+    "time_seconds": 0,
+    "time_hours": 0.0,
+    "original_scan_name": "RG2_dense_grad_40_3_202501271107",
+    "temperature_gradient_K_m": 40.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 344,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 23966039,
+    "ice_fraction": 0.374469359375,
+    "density_917_kg_m3": 343.388402546875,
+    "candidate_csv_rows": [
+      164,
+      171
+    ],
+    "positional_row_guess": 164,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "507480de7b6e5d17a6769786a008f2ff89c4af8cde70084a7628e3fdb186da6e",
+    "files": [
+      {
+        "name": "RG_dense_grad_40_3_t000_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "c1f04a19bb776615c353c12a7cbf5a3e6804fa225bb12965cf113cca484fd23a"
+      },
+      {
+        "name": "RG_dense_grad_40_3_t000_crop800_ds2_phase000.zraw",
+        "bytes": 5975948,
+        "sha256": "53bc5d1bc91b19bc6cc4ae7a08cd6de7f33e6647940279aeb7cc6ebbaa25a584"
+      }
+    ],
+    "metaio_pair_bytes": 5976397,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:13:35+00:00"
+  },
+  "RG_dense_grad_40_3_t006_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_40_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_40_3_seg.zarr.zip",
+    "time_index": 6,
+    "time_seconds": 86400,
+    "time_hours": 24.0,
+    "original_scan_name": "RG2_dense_grad_40_3_202501281107",
+    "temperature_gradient_K_m": 40.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 344,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 24023259,
+    "ice_fraction": 0.375363421875,
+    "density_917_kg_m3": 344.208257859375,
+    "candidate_csv_rows": [
+      164,
+      171
+    ],
+    "positional_row_guess": 165,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "b430ebdadd0bc47aec2008f681d8d0748cefe478dde09e007ad5aec9dad591d0",
+    "files": [
+      {
+        "name": "RG_dense_grad_40_3_t006_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "10b47ae4a791a6c8e8fc2b3ce7de5e51965e74d7aeeeb65e7c15d5d47326a6ee"
+      },
+      {
+        "name": "RG_dense_grad_40_3_t006_crop800_ds2_phase000.zraw",
+        "bytes": 6144993,
+        "sha256": "7ac374adc4ea172e677441e42ebfba083aa9f20c4447bfa33a2217b538081a4e"
+      }
+    ],
+    "metaio_pair_bytes": 6145442,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:14:09+00:00"
+  },
+  "RG_dense_grad_40_3_t012_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_40_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_40_3_seg.zarr.zip",
+    "time_index": 12,
+    "time_seconds": 172800,
+    "time_hours": 48.0,
+    "original_scan_name": "RG2_dense_grad_40_3_202501291107",
+    "temperature_gradient_K_m": 40.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 344,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 24032896,
+    "ice_fraction": 0.375514,
+    "density_917_kg_m3": 344.346338,
+    "candidate_csv_rows": [
+      164,
+      171
+    ],
+    "positional_row_guess": 166,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "fa353e211a4ba6007ca315fa7ae611d4326d3624f35415d3781c36f88a93d0d1",
+    "files": [
+      {
+        "name": "RG_dense_grad_40_3_t012_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "1ccef1260aac462d535f55bf8587435918ca60b88e15cf5e24ab13e13ab6df67"
+      },
+      {
+        "name": "RG_dense_grad_40_3_t012_crop800_ds2_phase000.zraw",
+        "bytes": 6280333,
+        "sha256": "d9a377766a4ce7879a31a8e1abc7d6b69fa5b2b105172ca5c137a064c0ee5e7d"
+      }
+    ],
+    "metaio_pair_bytes": 6280782,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:14:55+00:00"
+  },
+  "RG_dense_grad_40_3_t018_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_40_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_40_3_seg.zarr.zip",
+    "time_index": 18,
+    "time_seconds": 259200,
+    "time_hours": 72.0,
+    "original_scan_name": "RG2_dense_grad_40_3_202501301107",
+    "temperature_gradient_K_m": 40.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 344,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 24064962,
+    "ice_fraction": 0.37601503125,
+    "density_917_kg_m3": 344.80578365625,
+    "candidate_csv_rows": [
+      164,
+      171
+    ],
+    "positional_row_guess": 167,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "d5e22af990250ff6e3018e9010fbd9bdff1e9caa879ba0245104c07d7850d32d",
+    "files": [
+      {
+        "name": "RG_dense_grad_40_3_t018_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "a058fb1c457746f5a0c28f47d9a6a22e44533f89a0780eff3f077c5cf3ff6b9c"
+      },
+      {
+        "name": "RG_dense_grad_40_3_t018_crop800_ds2_phase000.zraw",
+        "bytes": 6335429,
+        "sha256": "ad0defcec4245163bc3d204d9584096d8a6a57c99b070f2ea23104f4952fa9f5"
+      }
+    ],
+    "metaio_pair_bytes": 6335878,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:15:33+00:00"
+  },
+  "RG_dense_grad_40_3_t024_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_40_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_40_3_seg.zarr.zip",
+    "time_index": 24,
+    "time_seconds": 345600,
+    "time_hours": 96.0,
+    "original_scan_name": "RG2_dense_grad_40_3_202501311107",
+    "temperature_gradient_K_m": 40.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 344,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 24077871,
+    "ice_fraction": 0.376216734375,
+    "density_917_kg_m3": 344.990745421875,
+    "candidate_csv_rows": [
+      164,
+      171
+    ],
+    "positional_row_guess": 168,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "522c4c82faa071104450d40d7169151bc4ca59c21f023e84332b9ca9fd2aeb3d",
+    "files": [
+      {
+        "name": "RG_dense_grad_40_3_t024_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "1e74ec990909d53d6a6c85bba7e1dd98a486bd4f85ec643151bed195b6c0ad75"
+      },
+      {
+        "name": "RG_dense_grad_40_3_t024_crop800_ds2_phase000.zraw",
+        "bytes": 6323368,
+        "sha256": "a24761dffa8fa1f1f3253d2518646c90cd45a0b82fab9073245d68649fbc16c2"
+      }
+    ],
+    "metaio_pair_bytes": 6323817,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:16:15+00:00"
+  },
+  "RG_dense_grad_40_3_t030_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_40_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_40_3_seg.zarr.zip",
+    "time_index": 30,
+    "time_seconds": 432000,
+    "time_hours": 120.0,
+    "original_scan_name": "RG2_dense_grad_40_3_202502011107",
+    "temperature_gradient_K_m": 40.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 344,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 24130278,
+    "ice_fraction": 0.37703559375,
+    "density_917_kg_m3": 345.74163946875,
+    "candidate_csv_rows": [
+      164,
+      171
+    ],
+    "positional_row_guess": 169,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "8efead517abce923ec4b99e2c9677c6f468224f136148bc2f82297664e2e801f",
+    "files": [
+      {
+        "name": "RG_dense_grad_40_3_t030_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "9f749a215c708da84c9cafa07b677adc94f8d9f5bb0e8fd9c7efec360b496a65"
+      },
+      {
+        "name": "RG_dense_grad_40_3_t030_crop800_ds2_phase000.zraw",
+        "bytes": 6280358,
+        "sha256": "49737e6d26c5b73d2d66d27f3d0571d4a29fb51a789cb38494ca3a735b68a905"
+      }
+    ],
+    "metaio_pair_bytes": 6280807,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:16:47+00:00"
+  },
+  "RG_dense_grad_40_3_t036_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_40_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_40_3_seg.zarr.zip",
+    "time_index": 36,
+    "time_seconds": 518400,
+    "time_hours": 144.0,
+    "original_scan_name": "RG2_dense_grad_40_3_202502021107",
+    "temperature_gradient_K_m": 40.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 344,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 24203979,
+    "ice_fraction": 0.378187171875,
+    "density_917_kg_m3": 346.797636609375,
+    "candidate_csv_rows": [
+      164,
+      171
+    ],
+    "positional_row_guess": 170,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "d465120964abb59cd336ee8cfec90ac9a8fe20091c2bece499c6db4eaa24c78c",
+    "files": [
+      {
+        "name": "RG_dense_grad_40_3_t036_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "3cba80aec70a01755e34b896b01e48f4c0e5635ccf48ec4fe1c0fa251cc04e69"
+      },
+      {
+        "name": "RG_dense_grad_40_3_t036_crop800_ds2_phase000.zraw",
+        "bytes": 6204069,
+        "sha256": "be64e0bac7f007a2669f57683d59864ee9804fbccc9a85e372033062ec0ba006"
+      }
+    ],
+    "metaio_pair_bytes": 6204518,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:17:32+00:00"
+  },
+  "RG_dense_grad_40_3_t041_crop800_ds2_phase000": {
+    "series": "RG_dense_grad_40_3",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_dense_grad_40_3_seg.zarr.zip",
+    "time_index": 41,
+    "time_seconds": 590400,
+    "time_hours": 164.0,
+    "original_scan_name": "RG2_dense_grad_40_3_202502030707",
+    "temperature_gradient_K_m": 40.0,
+    "temperature_mean_C": -3.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 344,
+    "initial_archive_SSA_m2_kg": 20,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 24286406,
+    "ice_fraction": 0.37947509375,
+    "density_917_kg_m3": 347.97866096875,
+    "candidate_csv_rows": [
+      164,
+      171
+    ],
+    "positional_row_guess": 171,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "1eab7d8aa3409bf5a7bc91a761a05e40d46a2e1847b675d28da72e681c89580b",
+    "files": [
+      {
+        "name": "RG_dense_grad_40_3_t041_crop800_ds2_phase000.mhd",
+        "bytes": 449,
+        "sha256": "6ac3f11639a3b5826089ca53f97f0a8878b1f28e8813eb4a65140ae5f56931c1"
+      },
+      {
+        "name": "RG_dense_grad_40_3_t041_crop800_ds2_phase000.zraw",
+        "bytes": 6177813,
+        "sha256": "10998b346e43ae96974de2eb2c3a763c688c8dba190d6497d3cec050fb8fd9bb"
+      }
+    ],
+    "metaio_pair_bytes": 6178262,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:18:08+00:00"
+  },
+  "RG_light_grad_100_8_t000_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_8",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_8_seg.zarr.zip",
+    "time_index": 0,
+    "time_seconds": 0,
+    "time_hours": 0.0,
+    "original_scan_name": "RG_light_grad_100_8_202506041215",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -8.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 245,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 16856387,
+    "ice_fraction": 0.263381046875,
+    "density_917_kg_m3": 241.52041998437502,
+    "candidate_csv_rows": [
+      212,
+      219
+    ],
+    "positional_row_guess": 212,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "b4966e0f89ac8643003313c6721b9e62f3e4a8bf5b62457049dd41e3e26ca8a9",
+    "files": [
+      {
+        "name": "RG_light_grad_100_8_t000_crop800_ds2_phase000.mhd",
+        "bytes": 450,
+        "sha256": "515d8a5f2daeb0f07ed88896abad5b5bf3028836ceb6f10b7d9b3f74e0e89b98"
+      },
+      {
+        "name": "RG_light_grad_100_8_t000_crop800_ds2_phase000.zraw",
+        "bytes": 5715860,
+        "sha256": "09c1e8f62f83b6d4daa3f3c8cf1c92af5b33d00b508572080b282a1a2cb5ec9e"
+      }
+    ],
+    "metaio_pair_bytes": 5716310,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:19:03+00:00"
+  },
+  "RG_light_grad_100_17_t000_crop800_ds2_phase000": {
+    "series": "RG_light_grad_100_17",
+    "source_url": "https://download.pangaea.de/dataset/992556/files/RG_light_grad_100_17_seg.zarr.zip",
+    "time_index": 0,
+    "time_seconds": 0,
+    "time_hours": 0.0,
+    "original_scan_name": "RG_light_grad_100_17_202505130941",
+    "temperature_gradient_K_m": 100.0,
+    "temperature_mean_C": -17.0,
+    "initial_snow_type": "RG",
+    "initial_archive_density_kg_m3": 239,
+    "initial_archive_SSA_m2_kg": 28,
+    "source_crop_start_zyx": [
+      50,
+      250,
+      250
+    ],
+    "source_crop_shape_zyx": [
+      800,
+      800,
+      800
+    ],
+    "shape_zyx": [
+      400,
+      400,
+      400
+    ],
+    "downsampling": "crop[::2, ::2, ::2]",
+    "phase_zyx": [
+      0,
+      0,
+      0
+    ],
+    "filtering": "none",
+    "labels": {
+      "0": "air",
+      "1": "ice"
+    },
+    "spacing_xyz_mm": [
+      0.01691032,
+      0.01691032,
+      0.01691032
+    ],
+    "origin_xyz_mm_relative_to_archive_grid": [
+      2.11379,
+      2.11379,
+      0.42275799999999997
+    ],
+    "ice_voxel_count": 16700947,
+    "ice_fraction": 0.260952296875,
+    "density_917_kg_m3": 239.29325623437498,
+    "candidate_csv_rows": [
+      196,
+      203
+    ],
+    "positional_row_guess": 196,
+    "row_note": "Group inferred from initial properties and grain evolution; the positional guess assumes daily sampling in CSV order. Neither is confirmed.",
+    "voxel_sha256": "232dacd87bd77eceadf269db645a6b591f34bb0a9dc65465705146b12951faee",
+    "files": [
+      {
+        "name": "RG_light_grad_100_17_t000_crop800_ds2_phase000.mhd",
+        "bytes": 451,
+        "sha256": "45970bf347fcdef4e9323043237c8e4f80cdeab3faac9adbef9d75b4a9204871"
+      },
+      {
+        "name": "RG_light_grad_100_17_t000_crop800_ds2_phase000.zraw",
+        "bytes": 5684430,
+        "sha256": "e7b02504f0005562f39a1aa6f65584cf1dca735f1b8188818309dbe2f987751c"
+      }
+    ],
+    "metaio_pair_bytes": 5684881,
+    "roundtrip_verified": true,
+    "exported_utc": "2026-10-27T23:19:37+00:00"
+  }
+}

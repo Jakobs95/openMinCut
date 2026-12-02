@@ -1,0 +1,68 @@
+cff-version: 1.2.0
+message: "If you use openMinCut, please cite it as below."
+title: "openMinCut: minimum-cut analysis of 3D microstructures"
+type: software
+authors:
+  - family-names: "Schöttner"
+    given-names: "Jakob"
+    orcid: "https://orcid.org/0000-0002-9031-8885"
+    affiliation: "WSL Institute for Snow and Avalanche Research SLF"
+version: "0.1.0"
+date-released: "2026-12-02"
+license: MIT
+keywords:
+  - minimum cut
+  - maximum flow
+  - micro-CT
+  - snow
+  - microstructure
+repository-code: "https://github.com/Jakobs95/openMinCut"
+url: "https://github.com/Jakobs95/openMinCut"
+abstract: "openMinCut finds the minimum cut of a 3D binary image, the smallest area of solid that has to be broken to separate two opposite faces of the sample, splits it into its separate bonds and measures them along all three axes."
+references:
+  - type: article
+    authors:
+      - family-names: "Hagenmuller"
+        given-names: "Pascal"
+      - family-names: "Calonne"
+        given-names: "Neige"
+      - family-names: "Chambon"
+        given-names: "Guillaume"
+      - family-names: "Flin"
+        given-names: "Frédéric"
+      - family-names: "Geindreau"
+        given-names: "Christian"
+      - family-names: "Naaim"
+        given-names: "Mohamed"
+    title: "Characterization of the snow microstructural bonding system through the minimum cut density"
+    journal: "Cold Regions Science and Technology"
+    volume: 108
+    start: 72
+    end: 79
+    year: 2014
+    doi: "10.1016/j.coldregions.2014.09.002"
+  - type: article
+    authors:
+      - family-names: "Schöttner"
+        given-names: "Jakob"
+      - family-names: "Zeller-Plumhoff"
+        given-names: "Berit"
+      - family-names: "Hagenmuller"
+        given-names: "Pascal"
+      - family-names: "Weißgraeber"
+        given-names: "Philipp"
+      - family-names: "Rosendahl"
+        given-names: "Philipp L."
+      - family-names: "Löwe"
+        given-names: "Henning"
+      - family-names: "Schweizer"
+        given-names: "Jürg"
+      - name-particle: "van"
+        family-names: "Herwijnen"
+        given-names: "Alec"
+    title: "The influence of snow microstructure on the compressive mechanical properties of weak snowpack layers"
+    journal: "Acta Materialia"
+    volume: 302
+    start: 121657
+    year: 2026
+    doi: "10.1016/j.actamat.2025.121657"

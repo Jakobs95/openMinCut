@@ -1,0 +1,14 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = True
+CompressedDataSize = 3500437
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = 2.1137899999999998 2.1137899999999998 0.42275799999999997
+CenterOfRotation = 0 0 0
+AnatomicalOrientation = RAI
+ElementSpacing = 0.01691032 0.01691032 0.01691032
+DimSize = 400 400 400
+ElementType = MET_UCHAR
+ElementDataFile = DF_light_iso_3_t012_crop800_ds2_phase000.zraw

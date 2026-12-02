@@ -1,0 +1,14 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = True
+CompressedDataSize = 5722353
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = 2.1137899999999998 2.1137899999999998 0.42275799999999997
+CenterOfRotation = 0 0 0
+AnatomicalOrientation = RAI
+ElementSpacing = 0.01691032 0.01691032 0.01691032
+DimSize = 400 400 400
+ElementType = MET_UCHAR
+ElementDataFile = RG_dense_grad_10_3_t030_crop800_ds2_phase000.zraw

@@ -1,0 +1,14 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = True
+CompressedDataSize = 8067791
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = 0 0 0
+CenterOfRotation = 0 0 0
+AnatomicalOrientation = RAI
+ElementSpacing = 0.029100000000000001 0.029100000000000001 0.029100000000000001
+DimSize = 664 664 664
+ElementType = MET_UCHAR
+ElementDataFile = e0000748_crop_seg_aimToMetaIO.zraw
